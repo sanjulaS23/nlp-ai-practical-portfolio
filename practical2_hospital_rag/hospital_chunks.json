@@ -1,0 +1,248 @@
+[
+  {
+    "id": "doctor_1",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Amara Perera (Cardiology): Dr. Amara Perera is a senior cardiologist with 20 years of experience. She specialises in interventional cardiology and heart failure management. Clinic: Monday, Wednesday, Friday 9am-1pm. Phone: 0112-345-001."
+  },
+  {
+    "id": "doctor_2",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Suresh Kumar (Neurology): Dr. Suresh Kumar leads the Neurology department. He treats epilepsy, stroke, Parkinson's disease, and migraines. Clinic hours: Tuesday and Thursday 10am-2pm. Phone: 0112-345-002."
+  },
+  {
+    "id": "doctor_3",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Nimali Fernando (Paediatrics): Dr. Nimali Fernando is a paediatrician caring for children from birth to 18. Vaccines, growth monitoring, asthma, and childhood illnesses. Appointments: weekdays 8am-12pm. Floor 2."
+  },
+  {
+    "id": "doctor_4",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Ravi Jayasinghe (Orthopaedics): Dr. Ravi Jayasinghe specialises in joint replacement and sports injuries. Knee replacement, hip replacement, shoulder surgery. Available: Wednesday and Saturday 9am-3pm. Floor 4."
+  },
+  {
+    "id": "doctor_5",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Priya Balasingham (Gynaecology): Dr. Priya Balasingham provides maternal and women's health services. Antenatal care, family planning, menopause management. Mon-Fri 9am-5pm. Floor 2."
+  },
+  {
+    "id": "doctor_6",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Chamara Wijeratne (Oncology): Dr. Chamara Wijejeratne is the head of Oncology. He treats breast cancer, lung cancer, and haematological malignancies. Tuesdays and Thursdays 9am-1pm. Floor 5."
+  },
+  {
+    "id": "doctor_7",
+    "source": "doctors",
+    "lang": "en",
+    "text": "Doctor Profile — Dr. Lakmini Dias (Endocrinology): Dr. Lakmini Dias manages diabetes, thyroid disorders, and hormonal conditions. Clinic: Mondays and Fridays 10am-2pm. Floor 3."
+  },
+  {
+    "id": "doctor_8",
+    "source": "doctors",
+    "lang": "si",
+    "text": "Doctor Profile — Dr. Kamala Dissanayake (General Medicine): Dr. Kamala Dissanayake සාමාන්‍ය වෛද්‍ය විශේෂඥ. ඇය දියවැඩියාව, රුධිර පීඩනය, උණ සහ සාමාන්‍ය රෝග සඳහා ප්‍රතිකාර කරයි. වේලාව: සඳුදා සිට සිකුරාදා 8am-4pm. 1 වන මහල."
+  },
+  {
+    "id": "doctor_9",
+    "source": "doctors",
+    "lang": "ta",
+    "text": "Doctor Profile — Dr. Vijay Arulrajah (Dermatology): Dr. Vijay Arulrajah தோல் நோய் நிபுணர். சொரியாஸிஸ், அரிப்பு, முகப்பரு மற்றும் தோல் புற்றுநோய் சிகிச்சை வழங்குகிறார். நேரம்: திங்கள், புதன், வெள்ளி 9am-1pm. இரண்டாவது மாடி."
+  },
+  {
+    "id": "doctor_10",
+    "source": "doctors",
+    "lang": "ta",
+    "text": "Doctor Profile — Dr. Ananthi Sivakumar (Cardiology): Dr. Ananthi Sivakumar இதய நோய் நிபுணர். மாரடைப்பு, இதய செயலிழப்பு மற்றும் உயர் இரத்த அழுத்தம் ஆகியவற்றை சிகிச்சை செய்கிறார். கிளினிக்: செவ்வாய், வியாழன் 9am-1pm."
+  },
+  {
+    "id": "dept_1",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Cardiology. Location: Floor 3. Phone: 0112-345-001. Opening hours: Mon-Fri 8am-5pm."
+  },
+  {
+    "id": "dept_2",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Neurology. Location: Floor 3. Phone: 0112-345-002. Opening hours: Mon-Fri 9am-4pm."
+  },
+  {
+    "id": "dept_3",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Paediatrics. Location: Floor 2. Phone: 0112-345-003. Opening hours: Mon-Sat 8am-6pm."
+  },
+  {
+    "id": "dept_4",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Orthopaedics. Location: Floor 4. Phone: 0112-345-004. Opening hours: Mon-Fri 8am-5pm."
+  },
+  {
+    "id": "dept_5",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Gynaecology. Location: Floor 2. Phone: 0112-345-005. Opening hours: Mon-Fri 9am-5pm."
+  },
+  {
+    "id": "dept_6",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Oncology. Location: Floor 5. Phone: 0112-345-006. Opening hours: Tue-Thu 9am-1pm."
+  },
+  {
+    "id": "dept_7",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Endocrinology. Location: Floor 3. Phone: 0112-345-007. Opening hours: Mon, Fri 10am-2pm."
+  },
+  {
+    "id": "dept_8",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: General Medicine. Location: Floor 1. Phone: 0112-345-008. Opening hours: Mon-Sat 7am-7pm."
+  },
+  {
+    "id": "dept_9",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Dermatology. Location: Floor 2. Phone: 0112-345-009. Opening hours: Mon-Fri 9am-4pm."
+  },
+  {
+    "id": "dept_10",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Emergency. Location: Floor 0. Phone: 0112-345-911. Opening hours: 24 hours / 7 days."
+  },
+  {
+    "id": "dept_11",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Pharmacy. Location: Floor 1. Phone: 0112-345-010. Opening hours: Mon-Sun 7am-10pm."
+  },
+  {
+    "id": "dept_12",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Radiology. Location: Floor 1. Phone: 0112-345-011. Opening hours: Mon-Fri 8am-8pm."
+  },
+  {
+    "id": "dept_13",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: Pathology Lab. Location: Floor 1. Phone: 0112-345-012. Opening hours: Mon-Sat 6am-6pm."
+  },
+  {
+    "id": "dept_14",
+    "source": "departments",
+    "lang": "en",
+    "text": "Department: ICU. Location: Floor 4. Phone: 0112-345-013. Opening hours: 24 hours — no direct calls."
+  },
+  {
+    "id": "svc_1",
+    "source": "services",
+    "lang": "en",
+    "text": "Appointment Booking: To book an appointment call 0112-345-000 or visit reception on Floor 1. Online booking: hospital.lk/appointments. Bring National ID. Cancellations must be made 24 hours in advance."
+  },
+  {
+    "id": "svc_2",
+    "source": "services",
+    "lang": "en",
+    "text": "Emergency Services: Our 24-hour Emergency Department is on the Ground Floor. Ambulance: 1990. The ER handles trauma, chest pain, stroke, severe breathing, unconsciousness, and all life-threatening conditions. Triage nurses assess severity within 5 minutes of arrival."
+  },
+  {
+    "id": "svc_3",
+    "source": "services",
+    "lang": "en",
+    "text": "Lab Tests: Pathology Lab is on Floor 1, open Mon-Sat 6am-6pm. Fasting blood tests must be done before 10am. Results online within 24 hours via patient portal at hospital.lk/results. Urine, stool, and culture tests available same day."
+  },
+  {
+    "id": "svc_4",
+    "source": "services",
+    "lang": "en",
+    "text": "Visiting Hours: General wards: 4pm-6pm weekdays; 10am-12pm and 4pm-6pm weekends. ICU: 10am-11am and 4pm-5pm daily, max 2 visitors per patient. Children under 12 not permitted in ICU or surgical wards."
+  },
+  {
+    "id": "svc_5",
+    "source": "services",
+    "lang": "en",
+    "text": "Insurance & Billing: We accept all major Sri Lankan health insurance. Cashless: Ceylinco, AIA, Softlogic, Union Assurance. Billing office: Floor 1, Mon-Fri 8am-5pm. Phone: 0112-345-099."
+  },
+  {
+    "id": "svc_6",
+    "source": "services",
+    "lang": "en",
+    "text": "Pharmacy: Hospital pharmacy is on Floor 1, open Mon-Sun 7am-10pm. Prescriptions from our doctors are filled within 20 minutes. Generic medicines available at reduced cost. Phone: 0112-345-010."
+  },
+  {
+    "id": "svc_7",
+    "source": "services",
+    "lang": "en",
+    "text": "Radiology & Imaging: X-ray, CT scan, MRI, and ultrasound available on Floor 1. CT and MRI require a doctor's referral. X-ray results in 1 hour. MRI reports in 24 hours. Phone: 0112-345-011."
+  },
+  {
+    "id": "svc_8",
+    "source": "services",
+    "lang": "en",
+    "text": "Parking: Free parking for up to 2 hours for patients and visitors. Enter from Hospital Road South Gate. Paid parking thereafter: Rs. 100/hour. Disability bays at main entrance."
+  },
+  {
+    "id": "svc_9",
+    "source": "services",
+    "lang": "en",
+    "text": "Patient Portal: Register at hospital.lk/portal to view test results, book appointments, and download discharge summaries. Requires a valid email and mobile number used at registration."
+  },
+  {
+    "id": "svc_10",
+    "source": "services",
+    "lang": "si",
+    "text": "හදිසි සේවා: හදිසි ගිලන් රථ අංකය: 1990. හෘදයාබාධ, ආඝාත රෝග ලක්ෂණ, දැඩි ලේ ගැලීම ඇතිවිට වහාම ගිලන් රථ ඇමතිය යුතුය. හදිසි ඒකකය 24 පැය, සතිය පුරා විවෘතව ඇත. ශූන්‍ය මහල."
+  },
+  {
+    "id": "svc_11",
+    "source": "services",
+    "lang": "si",
+    "text": "හමුවීම් (Appointment) ලබා ගැනීම: හමුවීමක් ලබා ගැනීම සඳහා 0112-345-000 අංකය අමතන්න හෝ 1 වන මහලේ 접수 (reception) ට ගොඩ ගන්න. ජාතික හැඳුනුම්පත රැගෙන එන්න."
+  },
+  {
+    "id": "svc_12",
+    "source": "services",
+    "lang": "si",
+    "text": "ළමා රෝග ශාඛාව: ළමා රෝග ශාඛාව 2 වන මහලෙහි ඇත. Dr. Nimali Fernando ළමා රෝග විශේෂඥ. සඳුදා සිට සිකුරාදා 8am-12pm. ළමුන්ගේ එන්නත් සහ වර්ධනය නිරීක්ෂණ සේවාව ලබාදෙයි."
+  },
+  {
+    "id": "svc_13",
+    "source": "services",
+    "lang": "si",
+    "text": "රසායනාගාර පරීක්ෂණ: රසායනාගාරය 1 වන මහලෙහි ඇත. සඳුදා සිට සෙනසුරාදා 6am-6pm දක්වා විවෘතය. නිරාහාර (fasting) රුධිර පරීක්ෂණ 10am ට පෙර ගත යුතුය. ප්‍රතිඵල: hospital.lk/results."
+  },
+  {
+    "id": "svc_14",
+    "source": "services",
+    "lang": "ta",
+    "text": "அவசர சேவைகள்: அவசர சேவை எண்: 1990. மாரடைப்பு, பக்கவாதம், அதிரடி காயம், உணர்விழப்பு ஆகியவற்றிற்கு உடனடியாக அவசர ஆம்புலன்ஸை அழைக்கவும். அவசர பிரிவு 24 மணி நேரமும், 7 நாட்களும் திறந்திருக்கும். தரை மாடி."
+  },
+  {
+    "id": "svc_15",
+    "source": "services",
+    "lang": "ta",
+    "text": "சந்திப்பு பதிவு: சந்திப்பு பதிவு செய்ய 0112-345-000 என்ற எண்ணில் அழைக்கவும் அல்லது முதல் மாடியில் உள்ள வரவேற்பு மையத்தை சந்திக்கவும். தேசிய அடையாள அட்டை கொண்டு வரவும்."
+  },
+  {
+    "id": "svc_16",
+    "source": "services",
+    "lang": "ta",
+    "text": "மருந்தகம் (Pharmacy): மருந்தகம் முதல் மாடியில் உள்ளது. திங்கள் முதல் ஞாயிறு வரை 7am-10pm திறந்திருக்கும். மருத்துவர் பரிந்துரை மருந்துகள் 20 நிமிடத்தில் வழங்கப்படும்."
+  },
+  {
+    "id": "svc_17",
+    "source": "services",
+    "lang": "ta",
+    "text": "ஆய்வக பரிசோதனைகள்: பரிசோதனை ஆய்வகம் முதல் மாடியில் உள்ளது. திங்கள் முதல் சனிக்கிழமை 6am-6pm திறந்திருக்கும். உண்ணாவிரத (fasting) இரத்த பரிசோதனைகள் காலை 10 மணிக்கு முன் செய்யப்பட வேண்டும்."
+  }
+]

@@ -1,0 +1,224 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://example.org/heart_ontology.owl"
+         xmlns="http://example.org/heart_ontology.owl#">
+
+<owl:Ontology rdf:about="http://example.org/heart_ontology.owl"/>
+
+<owl:ObjectProperty rdf:about="#has_symptom">
+  <rdfs:domain rdf:resource="#Disease"/>
+  <rdfs:range rdf:resource="#Symptom"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#has_diagnosis">
+  <rdfs:domain rdf:resource="#Disease"/>
+  <rdfs:range rdf:resource="#Diagnosis"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#has_medication">
+  <rdfs:domain rdf:resource="#Disease"/>
+  <rdfs:range rdf:resource="#Medication"/>
+</owl:ObjectProperty>
+
+<owl:Class rdf:about="#Disease">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Symptom">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Diagnosis">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Medication">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Hypertension">
+  <rdfs:subClassOf rdf:resource="#Disease"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CoronaryArteryDisease">
+  <rdfs:subClassOf rdf:resource="#Disease"/>
+</owl:Class>
+
+<owl:Class rdf:about="#HeartFailure">
+  <rdfs:subClassOf rdf:resource="#Disease"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Arrhythmia">
+  <rdfs:subClassOf rdf:resource="#Disease"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ValveDisease">
+  <rdfs:subClassOf rdf:resource="#Disease"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#Headache">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Dizziness">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BlurredVision">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BloodPressureMeasurement">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ACEInhibitor">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BetaBlocker">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Diuretic">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HypertensionCase">
+  <rdf:type rdf:resource="#Hypertension"/>
+  <has_symptom rdf:resource="#Headache"/>
+  <has_symptom rdf:resource="#Dizziness"/>
+  <has_symptom rdf:resource="#BlurredVision"/>
+  <has_diagnosis rdf:resource="#BloodPressureMeasurement"/>
+  <has_medication rdf:resource="#ACEInhibitor"/>
+  <has_medication rdf:resource="#BetaBlocker"/>
+  <has_medication rdf:resource="#Diuretic"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ChestPain">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ShortnessOfBreath">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Fatigue">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ECG">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CoronaryAngiogram">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Aspirin">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Statin">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Nitroglycerin">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CADcase">
+  <rdf:type rdf:resource="#CoronaryArteryDisease"/>
+  <has_symptom rdf:resource="#ChestPain"/>
+  <has_symptom rdf:resource="#ShortnessOfBreath"/>
+  <has_symptom rdf:resource="#Fatigue"/>
+  <has_diagnosis rdf:resource="#ECG"/>
+  <has_diagnosis rdf:resource="#CoronaryAngiogram"/>
+  <has_medication rdf:resource="#Aspirin"/>
+  <has_medication rdf:resource="#Statin"/>
+  <has_medication rdf:resource="#Nitroglycerin"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LegSwelling">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Echocardiogram">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#BNPTest">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HFcase">
+  <rdf:type rdf:resource="#HeartFailure"/>
+  <has_medication rdf:resource="#ACEInhibitor"/>
+  <has_medication rdf:resource="#BetaBlocker"/>
+  <has_medication rdf:resource="#Diuretic"/>
+  <has_symptom rdf:resource="#ShortnessOfBreath"/>
+  <has_symptom rdf:resource="#Fatigue"/>
+  <has_symptom rdf:resource="#LegSwelling"/>
+  <has_diagnosis rdf:resource="#Echocardiogram"/>
+  <has_diagnosis rdf:resource="#BNPTest"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Palpitations">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#FlutteringChest">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HolterMonitor">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AntiarrhythmicDrug">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ArrCase">
+  <rdf:type rdf:resource="#Arrhythmia"/>
+  <has_symptom rdf:resource="#Dizziness"/>
+  <has_medication rdf:resource="#BetaBlocker"/>
+  <has_diagnosis rdf:resource="#ECG"/>
+  <has_symptom rdf:resource="#Palpitations"/>
+  <has_symptom rdf:resource="#FlutteringChest"/>
+  <has_diagnosis rdf:resource="#HolterMonitor"/>
+  <has_medication rdf:resource="#AntiarrhythmicDrug"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#HeartMurmur">
+  <rdf:type rdf:resource="#Symptom"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#CardiacMRI">
+  <rdf:type rdf:resource="#Diagnosis"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Anticoagulant">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ValveSurgery">
+  <rdf:type rdf:resource="#Medication"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ValveCase">
+  <rdf:type rdf:resource="#ValveDisease"/>
+  <has_symptom rdf:resource="#ShortnessOfBreath"/>
+  <has_symptom rdf:resource="#Fatigue"/>
+  <has_diagnosis rdf:resource="#Echocardiogram"/>
+  <has_symptom rdf:resource="#HeartMurmur"/>
+  <has_diagnosis rdf:resource="#CardiacMRI"/>
+  <has_medication rdf:resource="#Anticoagulant"/>
+  <has_medication rdf:resource="#ValveSurgery"/>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>
